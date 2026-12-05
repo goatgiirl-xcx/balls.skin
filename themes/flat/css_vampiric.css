@@ -2,7 +2,7 @@
   --bg-main: #360505;
   --bg:#180303;
   --notebg:#472222;
-  --text: #ffffff;
+  --text: #f7f4e8;
   --button-bg: #200b0b;
   --jalinkhover:#7e1313;
 }
@@ -11,13 +11,11 @@
   max-width: 100%;
   text-align: center;
   background: var(--bg-main);
-  border-radius: 5px;
   padding-bottom:5px;
 }
 
 .main2 {
   max-width: 100%;
-  border-radius: 5px;
   padding-bottom:5px;
 }
 
@@ -33,7 +31,6 @@ a, button, a:visited {
   text-decoration: none;
   background-color: var(--button-bg);
   color: var(--text);
-  border-radius: 5px;
   padding-top:5px;
   padding-bottom:5px;
   margin-bottom:15px;
@@ -42,7 +39,6 @@ a, button, a:visited {
 }
 .pfp {
 	max-height:200px;
-	border-radius: 5px;
 }	
 .note {
 	background-color: var(--notebg);
