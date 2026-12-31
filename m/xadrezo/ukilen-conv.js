@@ -795,11 +795,18 @@ function bijectiveString(m, k) {
 
 						"mori": "",
 						"mor": "",
+						
 						"keuh": "",
 						"keua": "",
+
+						"tpelh": "",
+						"tpela": "",
 						
 						"suenmen": "",
 						"saian": "",
+
+						"gued": "",
+						"mineuš": ""
 
 						":": ":",
 						"\"": "«",
