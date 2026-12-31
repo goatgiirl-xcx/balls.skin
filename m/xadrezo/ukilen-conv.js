@@ -795,6 +795,8 @@ function bijectiveString(m, k) {
 
 						"mori": "",
 						"mor": "",
+						"kuols": "",
+						"nemes": "",
 						
 						"keuh": "",
 						"keua": "",
@@ -806,7 +808,7 @@ function bijectiveString(m, k) {
 						"saian": "",
 
 						"gued": "",
-						"mineuš": ""
+						"mineuš": "",
 
 						":": ":",
 						"\"": "«",
@@ -820,6 +822,7 @@ function bijectiveString(m, k) {
 						"“": "«",
 						"”": "»",
 						"": "",
+						"№": "",
 					}
 					
 					if (syl.slice(0, 1) == "\\" && syl.length > 1) {
