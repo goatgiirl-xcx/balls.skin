@@ -61,7 +61,7 @@ Angel, spirit;;inan;{doba}si </i>[do̞´.bä´.si]<i>;;ahan
 Angle (math);;inan;;;s
 Animal;;an;e{ya}wan </i>[ɛ̝.jä´.wän]<i>;;s
 Animal skin, leather;;inan;e{yacen} </i>[ɛ̝.jä´.tɕɛ̝n´]<i>;;s
-Annihilate, destroy;;verb;be{se} </i>[bɛ̝.sɛ̝´]<i>;;s
+Annihilate, destroy, devistate;;verb;be{se} </i>[bɛ̝.sɛ̝´]<i>;;s
 Announce;;verb;{yepo} </i>[jɛ̝´.po̞´]<i>;;s
 Annoy;;verb;{kyenun} </i>[kjɛ̝´.nun´]<i>;;s
 Anorexia;;inan;shisi{we} </i>[ɕi.si.wɛ̝´]<i>;;s
@@ -107,7 +107,7 @@ Autism;1;inan;in{je}yu{ya}do{ki}deyan </i>[in.dʑɛ̝´.ju.
 Auto, self, by ...self;1;verb;in{je} </i>[in.dʑɛ̝´]<i>;;s
 Autosluria, call oneself a slur;1;verb;yetuin{je}do{diin}sotue </i>[jɛ̝.tu.in.dʑɛ̝´.do̞.di:n´.so̞.tu.ɛ̝.]<i>;;s
 Autumn, Fall;;inan;{i}sepa </i>[i´.sɛ̝.pä]<i>;;s
-Avoid;;verb;be{ka} </i>[bɛ̝.kä´]<i>;;s
+Avoid, abstain, not partake;;verb;be{ka} </i>[bɛ̝.kä´]<i>;;s
 Aware;;verb;te{zhe}gu </i>[tɛ̝.ʑɛ̝´.gu]<i>;;s
 Away;;adj;le{pe} </i>[lɛ̝.pɛ̝´]<i>;;s
 Axe;;inan;{pa}te </i>[pä´.tɛ̝]<i>;;s
@@ -139,6 +139,7 @@ Bank;;inan;po{dyi} </i>[po̞.dji´]<i>;;s
 Baphia;TUKU;inan;{tu}kusa </i>[tu´.ku.sä]<i>;;s
 Baphian (Language);BAFI;inan;ba{fi} {di}ye </i>[bä.fi´ di´.jɛ̝]<i>;;s
 Baphian (People);NOPU;an;no{pu} si </i>[no̞.pu´ si]<i>;;s
+Baphomet;BAFIME;inan;ba{fi}me </i>[bä.fi´.mɛ̝]<i>;;real
 Bar, Tavern;;inan;ze{ga} </i>[zɛ̝.gä´]<i>;;s
 Barely;GATE;adj;{ga}te </i>[gä´.tɛ̝]<i>;Borrowed from Loremese;s
 Bark (tree);;an;zu{de} </i>[zu.dɛ̝´]<i>;Archaic;s
@@ -503,7 +504,7 @@ Decoration;;inan;ko{de} </i>[ko̞.dɛ̝´]<i>;;s
 Deduce;;verb;;;s
 Deep, (incredibly) below;;adj;tintin </i>[tin.tin]<i>;;s
 Deer;;an;{nyefu} </i>[njɛ̝´.fu´]<i>;;s
-Defence;;inan;;;s
+Defence, guard;;inan;;;s
 Defenestrate (legal);;verb;don{shete}yepe{dyi} </i>[do̞n.ɕɛ̝´.tɛ̝´.jɛ̝.pɛ̝.dji´]<i>;;s
 Defibrillator;;inan;;;s
 Deficate;;verb;;;s
@@ -527,6 +528,8 @@ Design;;verb;pefo{lu} </i>[pɛ̝.fo̞.lu´]<i>;;s
 Design;;inan;pefo{lu}zhu </i>[pɛ̝.fo̞.lu´.ʑu]<i>;;s
 Desire (deep);;verb;;;verb
 Desire, wish;;verb;;;verb
+Devistate, make really sad;;verb;;;s
+Devistated, really sad;;adj;;;s
 Diagnose;;verb;;;s
 Diamond;;inan;jo{izang} </i>[dʑo̞.i´.zäŋ´]<i>;;s
 Dictate;;verb;e{sye} </i>[ɛ̝.sjɛ̝´]<i>;;s
@@ -876,7 +879,7 @@ Group;;an;te{yum} </i>[tɛ̝.jum´]<i>;;s
 Grove, pocket (of nature), oasis;;an;{syefu} </i>[sjɛ̝´.fu´]<i>;;s
 Grow;;verb;e{len} </i>[ɛ̝.lɛ̝n´]<i>;;s
 Growth;;an;e{len}fo{nu} </i>[ɛ̝.lɛ̝n´.fo̞.nu´]<i>;;s
-Guard, protect;;verb;ko{wo} </i>[ko̞.wo̞´]<i>;;s
+Guard, protect, defend;;verb;ko{wo} </i>[ko̞.wo̞´]<i>;;s
 Guardian;;inan;ko{wo}si </i>[ko̞.wo̞´.si]<i>;;s
 Guardian Angel;;inan;ko{wodoba}si </i>[ko̞.wo̞´.do̞´.bä´.si]<i>;;s
 Guess;SEKO;verb;{se}ko </i>[sɛ̝´.ko̞]<i>;Borrowed from Azkali;ahan
@@ -998,6 +1001,7 @@ Incredibly, so, extremely, really, totally;AJO;adj;ayo </i>[ä.jo̞]<i>;;ahan
 Incubus, demon (masculine);;inan;;;s
 Independance;;adj;;;s
 Independant;;adj;;;s
+Indulge, enjoy, revel;;verb;u{wun} </i>[u.wun´]<i>;;s
 Infant, baby, young child;;an;pe{lezhu} </i>[pɛ̝.lɛ̝´.ʑu´]<i>;;s
 Infect;;verb;we{de} </i>[wɛ̝.dɛ̝´]<i>;;s
 Infection;;inan;we{de} </i>[wɛ̝.dɛ̝´]<i>;;s
@@ -1148,6 +1152,7 @@ Like (someone);;verb;ja{du} </i>[dʑä.du´]<i>;;s
 Like (something);;verb;zu{bbe} </i>[zu.b:ɛ̝´]<i>;;s
 Like Iike;;an;;;hy
 Like, -ish;;adj;de{ya} </i>[dɛ̝.jä´]<i>;relating to in mannerisms and appearance;s
+Lilith;LILITU;inan;{li}litu </i>[li´.li.tu]<i>;;real
 Lily;;an;;;s
 Limb;;an;{ta}we </i>[tä´.wɛ̝]<i>;;s
 Line;;inan;kin{gya} </i>[kin.gyä´]<i>;;s
@@ -1190,6 +1195,7 @@ Love;;verb;{e}pese </i>[ɛ̝´.pɛ̝.sɛ̝]<i>;;s
 Lover;;an;don{ze} </i>[do̞n.zɛ̝´]<i>;;s
 Low (amount);;adj;jo{pon} </i>[dʑo̞.pon´]<i>;;s
 Lower;;verb;tin{pum} </i>[tin.pum´]<i>;;s
+Lucifer;LUTSIFA;inan;lu{tsi}fa </i>[lu.tsi´.fä]<i>;;real
 Lunar cycle;;inan;{ge}jesho{tse} </i>[gɛ̝´.dʑɛ̝.ɕo̞.tsɛ̝´]<i>;;s
 Lunar phase, moon phase;;inan;{gelu}je </i>[gɛ̝´.lu´.dʑɛ̝]<i>;;s
 Lunch;;inan;;;s
@@ -1369,7 +1375,7 @@ Onesie, babies clothes;;inan;pe{le}u{ya} </i>[pɛ̝.lɛ̝´.u.jä´]<i>;;s
 Only, sole, singular, solo, alone;;adj;in{wa} </i>[in.wä´]<i>;;s
 Open;;verb;be{he} </i>[bɛ̝.hɛ̝´]<i>;;s
 Operate;;verb;;;s
-Oppose;;verb;he{gee} </i>[hɛ̝.gɛ̝:´]<i>;;s
+Oppose, against;;verb;he{gee} </i>[hɛ̝.gɛ̝:´]<i>;;s
 Opposite;;adj;he{gee} </i>[hɛ̝.gɛ̝:´]<i>;;s
 Opress;;verb;;;s
 Or;DONUN;con;do{nun} </i>[do̞.nun´]<i>;;s
@@ -1419,6 +1425,7 @@ Passage of time, delimitative, continuative;;inan;{ke}ju </i>[kɛ̝´.dʑu]<i
 Passive marker;;par;;;s
 Past;;noun;{po}ta </i>[po̞´.tä]<i>;Borrowed from Jkawi;s
 Past;;inan;se{de}ye </i>[sɛ̝.dɛ̝´.jɛ̝]<i>;;s
+Pasta;;inan;;;s
 Paste;;inan;lo{pe} </i>[lo̞.pɛ̝´]<i>;;s
 Paste, glue;;verb;lo{pe} </i>[lo̞.pɛ̝´]<i>;;s
 Patch (software);;inan;ke{tsa} </i>[kɛ̝.tsä´]<i>;;s
@@ -1527,7 +1534,7 @@ Powder;;inan;{la}ma </i>[lä´.mä]<i>;Borrowed from Jkawi;s
 Power;;inan;kaa </i>[kä:]<i>;Treveist;s
 Power;;an;o{wa}ke </i>[o̞.wä´.kɛ̝]<i>;;s
 Power;;an;o{we} </i>[o̞.wɛ̝´]<i>;;s
-Praise;;verb;sotue </i>[so̞.tu.ɛ̝.]<i>;;s
+Praise, hail, great (leader…);;verb;sotue </i>[so̞.tu.ɛ̝.]<i>;;s
 Pray;;verb;;;s
 Prayer;;inan;u{zhe} </i>[u´.ʑɛ̝´]<i>;;s
 Predict;;verb;;;s
@@ -1640,8 +1647,8 @@ Rent, borrow;;verb;ba{di} </i>[bä.di´]<i>;;s
 Repair;;verb;;;s
 Repeat (a prayer, mantra);;verb;etezo </i>[ɛ̝.tɛ̝.zo̞]<i>;;s
 Report;;verb;yu{ba} </i>[ju.bä´]<i>;;s
-Represent (legally);;verb;;Can be used to generally mean representing something;s
-Represent (politically);;verb;;;s
+Represent;;verb;{sabe} </i>[sä´.bɛ̝´]<i>;Used to generally mean representing something, legally and otherwise;s
+Represent (politically);;verb;ke{be} </i>[kɛ̝.bɛ̝´]<i>;Used to mean representing politically and religiously;s
 Republic;;inan;;;s
 Require;;verb;{tsi}pe </i>[tsi´.pɛ̝]<i>;;s
 Research;;verb;;;s
@@ -1704,11 +1711,12 @@ Russia;LUŚA;inan;lu{sha} </i>[lu.ɕä´]<i>;;real
 Sad;;adj;e{she} </i>[ɛ̝.ɕɛ̝´]<i>;;s
 Salad;;inan;{sye}u{ya} </i>[sjɛ̝´.u.jä´]<i>;;s
 Salt;;inan;to{ze} </i>[to̞.zɛ̝´]<i>;;s
+Samael (archangel);SAMILA;inan;sa{mi}le </i>[sä.mi´.lɛ̝]<i>;;real
 Same;;adj;de{su} </i>[dɛ̝.su´]<i>;;s
 Sand;;inan;li{she} </i>[li.ɕɛ̝´]<i>;;s
 Sanguine, blood (formal);;an;jo{we} </i>[dʑo̞.wɛ̝´]<i>;;s
-Satan;;inan;;;real
-Satanist;;an;;;real
+Satan;SATANA;inan;{sa}tana </i>[sä´.tä.nä]<i>;;real
+Satanist;SATANA;an;{sa}tanasi </i>[sä´.tä.nä.si]<i>;;real
 Satisfy;;verb;de{fa} </i>[dɛ̝.fä´]<i>;;s
 Saturn;;inan;{sang} </i>[säŋ´]<i>;;s
 Sauté;;verb;desa{be} </i>[dɛ̝.sä.bɛ̝´]<i>;;s
@@ -1747,10 +1755,12 @@ See, examine;;verb;gu </i>[gu]<i>;;s
 Seed;;an;{ba} </i>[bä´]<i>;;s
 Seem;;verb;gu{we} </i>[gu.wɛ̝´]<i>;;s
 Seem (clothes);;inan;;;s
-Self-defence;;inan;;;s
-Self-harm, cut;;verb;;;s
-Self-harm, self-mutilation;;inan;;;s
-Selfemulation;;verb;;;s
+Self-defence;1;inan;in{je}ko </i>[in.dʑɛ̝´.ko̞]<i>;;s
+Self-emulation;1;verb;in{je}ja </i>[in.dʑɛ̝´.dʑä]<i>;;s
+Self-harm;1;verb;in{je}jun </i>[in.dʑɛ̝´.jun]<i>;;s
+Self-harm, self-depricate;1;verb;in{je}mo </i>[in.dʑɛ̝´.mo̞]<i>;;s
+Self-harm, self-mutilation, cut;1;verb;in{je}ko </i>[in.dʑɛ̝´.ko̞]<i>;;s
+Self-improvement;1;verb;in{jelen} </i>[in.dʑɛ̝´.lɛ̝n´]<i>;;s
 Sell;;verb;e{ko} </i>[ɛ̝.ko̞´]<i>;;s
 Semen (formal);;an;;;s
 Semen (informal);;an;;;s
@@ -1760,6 +1770,7 @@ Serve;;verb;ba{to} </i>[bä.to̞´]<i>;;s
 Service;;inan;;;s
 Service (industry);;inan;;;s
 Set;;verb;a{ta} </i>[ä.tä´]<i>;;s
+Set on fire, ignite;;verb;deja </i>[dɛ̝.dʑä]<i>;;s
 Settings, config;ŽI;inan;de{yazhi} </i>[dɛ̝.jä´.ʑi´]<i>;;s
 Settle;;verb;;;s
 Seven;11;num;{daa} </i>[dä:´]<i>;Seen in a more slang sense, saying “in in” is more formal;s
@@ -1866,6 +1877,7 @@ Sovereign;;verb;;;s
 Sow (seeds);;verb;tin{ti} </i>[tin.ti´]<i>;;s
 Soy;;an;zu{we}ye </i>[zu.wɛ̝´.jɛ̝]<i>;;s
 Space, area;;inan;;;s
+Spaghetti, (thin, long) pasta;;inan;;;s
 Speak, say;;verb;e{ye} </i>[ɛ̝.jɛ̝´]<i>;;s
 Spear;;inan;du{san} </i>[du.sän´]<i>;;s
 Speed, pace;;inan;{e}jem </i>[ɛ̝´.dʑɛ̝m]<i>;;s
@@ -1928,6 +1940,7 @@ Sticky;;adj;lozhu </i>[lo̞.ʑu]<i>;;s
 Still, not moving;;verb;ki{si} </i>[ki.su´]<i>;;s
 Stimulant;;inan;;;s
 Stimulate;;verb;wetete </i>[wɛ̝.tɛ̝.tɛ̝]<i>;;s
+Stirfry;;inan;{sye}seu{ya} </i>[sjɛ̝´.sɛ̝.u.jä´ ]<i>;;s
 Stone, rock;;inan;wo{zang} </i>[wo̞.zäŋ´]<i>;;s
 Stoned, high;;adj;kaye{da}yan </i>[kä.jɛ̝.dä´.yän]<i>;;s
 Stoner;;an;kaye{da}si </i>[kä.jɛ̝.dä´.si]<i>;;s
@@ -1981,6 +1994,7 @@ Support, rack;;inan;{co} </i>[tɕo̞´ ]<i>;;s
 Sure, certain;;adj;;;s
 Surgery;;inan;{kye}te </i>[kjɛ̝´.tɛ̝]<i>;;s
 Survey;;inan;;;s
+Survey, ask (many);;verb;;;s
 Sushi;POKJO;inan;po{kyo} </i>[po̞.kjo̞´]<i>;;s
 Sushi;;inan;po{kyo} </i>[po̞.kjo̞´]<i>;;s
 Suspicious;;verb;{so}gudo </i>[so̞´.gu.do̞]<i>;;s
@@ -1995,7 +2009,7 @@ Swim;;verb;{zang} </i>[zäŋ´]<i>;;s
 Swing, wobble, (unstablely) move, warble, wag, wave;;verb;ta{ni} </i>[tä.ni´]<i>;;s
 Sword, blade;;inan;{ki}a{si} </i>[ki´.ä.si´]<i>;;s
 Sympathy;;inan;she{zo}zi </i>[ɕɛ̝.zo̞´.zi]<i>;;s
-System (technology);;inan;;;s
+System (technology), computer (system);;inan;;;s
 System, structure of doing something;;inan;;;s
 Table;;inan;{an}ka </i>[än´.kä]<i>;Unknown origin;s
 Tail;;an;ko{se} </i>[ko̞.sɛ̝´]<i>;;s
@@ -2129,7 +2143,7 @@ Turn (over);;verb;{do}pä </i>[do̞´.pä]<i>;;s
 Turret;;inan;;;s
 Twelve;16;num;si{wi} </i>[si.wi´]<i>;Seen in a more slang sense, saying “in nu” is more formal;s
 Twin, pair;;inan;cese </i>[tɕɛ̝.sɛ̝]<i>;;s
-Twist;;verb;lo{na} </i>[lo̞.nä´]<i>;;s
+Twist, bend (in a path);;verb;lo{na} </i>[lo̞.nä´]<i>;;s
 Two;2;num;ce </i>[tɕɛ̝]<i>;;s
 Type, genre;;inan;ju{kang} </i>[dʑu.käŋ´]<i>;;s
 Tyrosia;DAILOŚIJA;inan;da{i}lo{shi}ya{sa} </i>[dä.i´.lo̞.ɕi´.jä.sä´]<i>;;s
@@ -2160,7 +2174,6 @@ Uranus;;inan;e{ken} </i>[ɛ̝.kɛ̝n´]<i>;;s
 Urine (formal);;an;;;s
 Urine (informal), pee, wee;;an;;;s
 Use;;verb;{i}sheke </i>[i´.ɕɛ̝.kɛ̝]<i>;;s
-USP, unique selling point;;inan;;;s
 Usurp, coup de tat;;verb;;;s
 Uterus;;an;;;s
 Vaccinate;;verb;so{shesan} </i>[so̞.ɕɛ̝´.sän´]<i>;;s
